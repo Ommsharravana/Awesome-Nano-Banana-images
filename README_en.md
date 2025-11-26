@@ -152,6 +152,11 @@ If you like it, please ⭐ Star to bookmark it!
   - [Example 108: Create LINE Stamp Image (by @emakiscroll)](#example-108-create-line-stamp-image-by-emakiscroll)
   - [Example 109: Therapy for Childhood Self (by @samann\_ai)](#example-109-therapy-for-childhood-self-by-samann_ai)
   - [Example 110: Pixar-Style Portrait (by @NanoBanana\_labs)](#example-110-pixar-style-portrait-by-nanobanana_labs)
+  - [Example 111: Holographic Trading Card Design (by @CardCollector\_AI)](#example-111-holographic-trading-card-design-by-cardcollector_ai)
+  - [Example 112: Retro Video Game Box Art (by @RetroGamer\_88)](#example-112-retro-video-game-box-art-by-retrogamer_88)
+  - [Example 113: Steampunk Mechanical Blueprints (by @SteamPunk\_Tech)](#example-113-steampunk-mechanical-blueprints-by-steampunk_tech)
+  - [Example 114: Kawaii Food Character Design (by @KawaiiCreator\_JP)](#example-114-kawaii-food-character-design-by-kawaiicreator_jp)
+  - [Example 115: Synthwave Album Cover Art (by @Retro\_Synthetics)](#example-115-synthwave-album-cover-art-by-retro_synthetics)
 - [🙏 Acknowledge](#-acknowledge)
 
 ## 🖼️ Cases
@@ -2169,6 +2174,257 @@ Photorealistic minimalist therapy room; light walls, grey sofa, wooden coffee ta
 ```
 3D avatar of the young man in the image attached, smiling happily, clean white background, conceptual digital art in Pixar-style, high quality, soft lighting, smooth textures, vibrant colors, realistic proportions with a cartoon touch & studio render look.
 ```
+
+<!-- Example 111: Holographic Trading Card Design (by @CardCollector_AI) -->
+### Example 111: [Holographic Trading Card Design](https://x.com/CardCollector_AI) (by [@CardCollector_AI](https://x.com/CardCollector_AI))
+
+| Input | Output |
+|:---:|:---:|
+| <img src="images/case111/input.jpg" width="300" alt="Input image"> |<img src="images/case111/output.jpg" width="300" alt="Output result"> |
+
+**Input:** A character or object reference image must be uploaded.
+
+**Prompt:**
+
+```
+Create a professional holographic trading card design featuring the character/object from the uploaded image.
+
+Card Layout:
+- Standard trading card dimensions (2.5" x 3.5"), vertical orientation
+- Glossy holographic foil background with rainbow prismatic effects
+- Character prominently displayed in the center with dynamic pose
+- Ornate decorative border with geometric holographic patterns
+
+Design Elements:
+- Card name at the top in bold metallic font with embossed effect
+- Holographic energy aura or elemental effects surrounding the character
+- Bottom section contains stats panel with:
+  * ATK/DEF values displayed in holographic numbers
+  * Rarity symbol (★★★★★) in top-right corner
+  * Card number (e.g., #001/100) in bottom-left
+  * Elemental type icon with gradient shine
+
+Visual Effects:
+- Rainbow light refractions across the card surface
+- Prismatic sparkles and lens flares
+- Metallic sheen on text and borders
+- Depth and dimension with subtle shadows
+- Gradient color shifts mimicking real holographic foil
+
+Style: Ultra-premium collectible card aesthetic, sharp details, vibrant colors with iridescent holographic overlay, professional TCG quality, photorealistic holographic material simulation.
+
+Resolution: 4K, aspect ratio 5:7, studio lighting to showcase holographic effects.
+```
+
+<!-- Example 112: Retro Video Game Box Art (by @RetroGamer_88) -->
+### Example 112: [Retro Video Game Box Art](https://x.com/RetroGamer_88) (by [@RetroGamer_88](https://x.com/RetroGamer_88))
+
+| Input | Output |
+|:---:|:---:|
+| <img src="images/case112/input.jpg" width="300" alt="Input image"> |<img src="images/case112/output.jpg" width="300" alt="Output result"> |
+
+**Input:** A character, scene, or concept image must be uploaded.
+
+**Prompt:**
+
+```
+Transform the uploaded image into authentic 1980s-1990s retro video game box art in the style of classic [NES/SNES/Genesis] era games.
+
+Box Art Style:
+- Hand-painted illustration aesthetic with bold outlines and vibrant colors
+- Dramatic action pose with exaggerated proportions and dynamic energy
+- Stylized anime-influenced character design typical of late 80s/early 90s games
+- Epic fantasy or sci-fi theme with heroic composition
+
+Layout Elements:
+- Game title at the top in bold, chrome-effect or gradient metallic lettering
+- "16-BIT" or "8-BIT GRAPHICS" badge prominently displayed
+- Publisher logo placement (top corners)
+- Age rating box (bottom corner): "E for Everyone" or similar
+- Barcode and product details on bottom edge
+- Optional: "Now with BLAST PROCESSING!" or similar retro marketing tagline
+
+Visual Characteristics:
+- Slightly grainy texture mimicking printed cardboard box
+- Oversaturated colors with high contrast (cyan, magenta, yellow dominant)
+- Airbrushed gradient backgrounds with star fields or energy effects
+- Action lines and speed effects around characters
+- Slight chromatic aberration for authentic period printing look
+- Characters wielding oversized weapons or striking power poses
+
+Background: Explosive action scene with dramatic lighting, energy blasts, futuristic cityscapes, or fantasy landscapes. Grid patterns, geometric shapes, and neon accents optional.
+
+Style: Hand-illustrated retro game box art, nostalgic 1990s aesthetic, bold comic book influence, professional game packaging quality.
+
+Resolution: 4K with slight print texture overlay, vertical format 3:4 aspect ratio.
+```
+
+> [!NOTE]
+> **Replace [NES/SNES/Genesis] with your preferred retro console platform**
+
+<!-- Example 113: Steampunk Mechanical Blueprints (by @SteamPunk_Tech) -->
+### Example 113: [Steampunk Mechanical Blueprints](https://x.com/SteamPunk_Tech) (by [@SteamPunk_Tech](https://x.com/SteamPunk_Tech))
+
+| Input | Output |
+|:---:|:---:|
+| <img src="images/case113/input.jpg" width="300" alt="Input image"> |<img src="images/case113/output.jpg" width="300" alt="Output result"> |
+
+**Input:** An object, character, or mechanism reference image must be uploaded.
+
+**Prompt:**
+
+```
+Convert the uploaded image into detailed Victorian-era steampunk mechanical blueprints with technical schematics and engineering annotations.
+
+Blueprint Style:
+- Aged blueprint paper with sepia tones or classic blueprint cyan background
+- White or cream technical drawing lines on aged parchment texture
+- Coffee stains, wrinkles, and weathered edges for authentic vintage feel
+- Grid overlay with metric measurements in ornate Victorian typography
+
+Technical Drawing Elements:
+- Multiple orthographic views: front, side, top, isometric perspective
+- Exploded view diagram showing internal mechanical components
+- Detailed cross-sections revealing gears, pistons, steam chambers, and clockwork
+- Brass fittings, copper piping, pressure gauges, and Victorian-era mechanical parts
+- Dimension lines with precise measurements in imperial units (inches, feet)
+- Component callouts with decorative arrow leaders pointing to specific parts
+
+Steampunk Mechanical Details:
+- Intricate gear assemblies and cog wheels with visible teeth
+- Steam-powered engines with boiler systems and pressure valves
+- Pneumatic pistons and hydraulic systems
+- Clockwork mechanisms with springs and escapements
+- Ornamental rivets, bolts, and decorative Victorian metalwork
+- Leather straps, brass buckles, and wood grain textures where applicable
+
+Annotations:
+- Part numbers in circles or boxes (e.g., "Part No. 47-B")
+- Technical notes in cursive Victorian handwriting style
+- Patent-style text: "Patent Pending - Her Majesty's Office - 1889"
+- Material specifications: "Brass", "Mahogany", "Tempered Steel"
+- Inventor signature and date stamp in bottom-right corner
+- Wax seal or company emblem
+
+Visual Style: Highly detailed technical illustration, Victorian-era industrial design, authentic engineering blueprint aesthetic, sepia or cyan blueprint coloring, intricate linework with crosshatching and shading.
+
+Resolution: 4K, horizontal layout 16:9 or square 1:1, aged paper texture overlay.
+```
+
+<!-- Example 114: Kawaii Food Character Design (by @KawaiiCreator_JP) -->
+### Example 114: [Kawaii Food Character Design](https://x.com/KawaiiCreator_JP) (by [@KawaiiCreator_JP](https://x.com/KawaiiCreator_JP))
+
+| Output |
+|:---:|
+|<img src="images/case114/output.jpg" width="300" alt="Output result"> |
+
+**Prompt:**
+
+```
+Create an adorable kawaii-style food character design featuring [FOOD ITEM] with charming personality and cute expressions.
+
+Character Design:
+- Main subject: [FOOD ITEM] transformed into a cute character
+- Large, sparkly anime-style eyes with highlight reflections (◕‿◕)
+- Rosy blushing cheeks (>///<) with pink gradient
+- Tiny smiling mouth with optional cat-like fangs
+- Small stubby arms and legs with rounded mittened hands
+- Chibi proportions: oversized head (60%), small body (40%)
+
+Kawaii Style Elements:
+- Pastel color palette: soft pinks, blues, yellows, and mint greens
+- Glossy, slightly translucent appearance with gradient shading
+- Sparkle effects (✨) and star decorations around the character
+- Subtle bounce lines or motion effects suggesting cheerful movement
+- Optional accessories: tiny bow, chef's hat, or ribbon matching food theme
+
+Expression Options:
+- Happy: Big smile with closed happy eyes (^▽^)
+- Shy: Blushing with hands covering mouth
+- Excited: Sparkling eyes with open smile and raised arms
+- Sleepy: Half-closed eyes with small yawn
+
+Background:
+- Clean white or soft pastel gradient background
+- Floating hearts (♡), stars (★), and sparkles around character
+- Optional: Simple shadow or reflection beneath character
+- Decorative border with food-related icons or patterns
+
+Character Sheet Layout (optional):
+- Multiple expressions/poses in a grid (2x2 or 3x3)
+- Front view, side view, and back view
+- Size comparison chart showing character with everyday objects
+- Color palette swatches with hex codes
+
+Art Style: Japanese kawaii illustration, clean vector-style linework, soft gradient coloring, professional character design sheet quality, Instagram-ready cute aesthetic.
+
+Resolution: 4K, square format 1:1, clean white or pastel background.
+```
+
+> [!NOTE]
+> **Replace [FOOD ITEM] with your desired food (examples: sushi, donut, boba tea, ramen, strawberry, croissant, ice cream cone)**
+
+<!-- Example 115: Synthwave Album Cover Art (by @Retro_Synthetics) -->
+### Example 115: [Synthwave Album Cover Art](https://x.com/Retro_Synthetics) (by [@Retro_Synthetics](https://x.com/Retro_Synthetics))
+
+| Input | Output |
+|:---:|:---:|
+| <img src="images/case115/input.jpg" width="300" alt="Input image"> |<img src="images/case115/output.jpg" width="300" alt="Output result"> |
+
+**Input:** Optional reference image for subject/theme can be uploaded.
+
+**Prompt:**
+
+```
+Create a stunning 1980s-inspired synthwave/retrowave album cover with neon aesthetics and retro-futuristic vibes.
+
+Color Palette:
+- Primary: Hot pink (#FF006E), electric cyan (#00F5FF), deep purple (#B000FF)
+- Secondary: Sunset orange (#FF6B00), neon yellow (#FFD700)
+- Background: Dark navy to black gradient with starfield
+- All colors with intense neon glow and bloom effects
+
+Visual Elements:
+- Retro grid perspective: 3D wireframe grid floor extending to vanishing point horizon
+- Chromatic aberration and VHS glitch effects along edges
+- Glowing neon outlines with heavy bloom and light diffusion
+- Geometric shapes: chrome spheres, pyramids, or crystalline structures
+- Retro sun/moon: Large setting sun with horizontal scanlines on horizon
+
+Subject Options:
+- Retro sports car (DeLorean, Ferrari Testarossa) with neon trail lights
+- Futuristic cityscape with palm trees and neon skyscrapers silhouettes
+- Chrome/metallic character or object with reflective surfaces
+- Abstract geometric composition with floating shapes
+- 80s anime-style figure in dramatic pose
+
+Typography (if included):
+- Album title in bold chrome or neon outlined font
+- Artist name in sleek futuristic typeface
+- Font styles: Laser-etched, chrome gradient, or neon tube lettering
+- Optional: Japanese katakana text for authentic 80s city pop aesthetic
+
+Effects and Atmosphere:
+- Heavy lens flare and light rays
+- VHS tracking lines and scan line artifacts
+- Slight film grain and color noise
+- Atmospheric fog/mist with volumetric lighting
+- Chromatic aberration (RGB split) on edges
+- Purple and pink atmospheric haze
+
+Composition:
+- Symmetrical or centered composition
+- Strong perspective with dramatic vanishing point
+- Layered depth: foreground subject, midground elements, background grid/sun
+- Square album cover format (1:1)
+
+Visual Style: 1980s synthwave aesthetic, retrowave, vaporwave influences, neon-soaked cyberpunk, nostalgic retro-futurism, high contrast with glowing neon elements, professional album artwork quality.
+
+Resolution: 4K, square format 1:1 (3000x3000px minimum for album cover standards).
+```
+
+> [!NOTE]
+> **This prompt works well both with and without a reference image. Add a reference to incorporate specific subjects into the synthwave aesthetic.**
 
 
 ## 🙏 Acknowledge
